@@ -4,45 +4,9 @@ PRODID:-////Stream Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:stream-25252211@dr-ravenholm
-DTSTAMP:20261105T010000Z
-LAST-MODIFIED:20261202T231700Z
-DTSTART:20261126T193000Z
-DTEND:20261126T233000Z
-SUMMARY:Nerina Pallot | Ep. 5 - Airdrie Town Hall
-DESCRIPTION:Thursday is something different: Nerina Pallot live. We're
- trading our usual gaming chaos for an evening of music, with a special
- 19:30-23:30 GMT slot in the schedule. No concrete pumps, sandworms, or
- Oblivion Gates required - at least that's the plan. A very special night
- as I head to Airdrie Town Hall to see my favourite artist, Nerina Pallot,
- performing live. I'm really looking forward to an evening of fantastic
- music and getting to experience one of my favourite artists in concert.
-URL:https://www.youtube.com/watch?v=
-CATEGORIES:Nerina Pallot
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25282211@dr-ravenholm
-DTSTAMP:20261108T010000Z
-LAST-MODIFIED:20261202T231700Z
-DTSTART:20261129T213000Z
-DTEND:20261129T233000Z
-SUMMARY:Movie Night | Ep. 91 - Star Trek II: The Wrath of Khan (1982)
-DESCRIPTION:We finish the week with Movie Night Episode 91 and Star Trek
- II: The Wrath of Khan (1982). Kirk and the Enterprise crew face an old
- adversary, while we settle in with snacks and the community. A proper
- science-fiction finale to the week. Meet you all on Discord for Movie
- Night.
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Movie Night
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:stream-25292211@dr-ravenholm
 DTSTAMP:20261109T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261130T213000Z
 DTEND:20261130T233000Z
 SUMMARY:Construction Simulator | Ep. 51 - The Villagers Wanted Peace and
@@ -63,7 +27,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25302211@dr-ravenholm
 DTSTAMP:20261110T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261201T213000Z
 DTEND:20261201T233000Z
 SUMMARY:Star Trek Online | Ep. 16 - Computer, Define 'Routine Mission'
@@ -84,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25312211@dr-ravenholm
 DTSTAMP:20261111T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261202T213000Z
 DTEND:20261202T233000Z
 SUMMARY:Hitman: Codename 47 | Ep. 1 - Diana, You Never Mentioned There'd
@@ -103,80 +67,15 @@ DESCRIPTION:A brand-new series begins with Hitman: Codename 47, where
  disguises, unexpected complications and carefully laid plans that will
  probably go spectacularly wrong. Can we become the ultimate professional
  assassin, or will our attempts at stealth descend into complete chaos?
-URL:https://www.twitch.tv/dr_ravenholm
+URL:https://www.youtube.com/watch?v=3YJZ0HRFaMc
 CATEGORIES:Hitman: Codename 47
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25322211@dr-ravenholm
-DTSTAMP:20261112T010000Z
-LAST-MODIFIED:20261202T231700Z
-DTSTART:20261203T213000Z
-DTEND:20261203T233000Z
-SUMMARY:Bayonetta Origins: Cereza and the Lost Demon | Ep. 3 - Tiny Witch,
- Big Forest, Absolutely No Adult Supervision
-DESCRIPTION:Cereza and Cheshire head deeper into the mysterious forest in
- Bayonetta Origins, and there's still no responsible adult in sight. Expect
- puzzles, strange creatures, and a tiny witch doing her best to handle a
- situation that really ought to come with supervision. A magical storybook
- adventure following a young Cereza, long before she became the legendary
- Bayonetta. Alongside her demon companion Cheshire, she explores an
- enchanted forest filled with puzzles, secrets, and dangerous creatures in
- a beautifully illustrated fantasy world.
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Bayonetta Origins: Cereza and the Lost Demon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25332211@dr-ravenholm
-DTSTAMP:20261113T010000Z
-LAST-MODIFIED:20261202T231700Z
-DTSTART:20261204T213000Z
-DTEND:20261204T233000Z
-SUMMARY:Red Dead Redemption II | Ep. 26 - The Devil Don't Knock Before He
- Comes Calling
-DESCRIPTION:Arthur Morgan's journey continues in Red Dead Redemption II
- Episode 26. Whatever trouble is waiting on the road, it probably won't
- announce itself politely first. Let's see where the story takes us, and
- whether we can get through one evening without making things worse. Arthur
- Morgan and the Van der Linde Gang are outlaws on the run. With federal
- agents and bounty hunters massing on their heels, the gang must rob,
- steal, and fight their way across the rugged heartland in order to survive.
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Red Dead Redemption II
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25342211@dr-ravenholm
-DTSTAMP:20261114T010000Z
-LAST-MODIFIED:20261202T231700Z
-DTSTART:20261205T213000Z
-DTEND:20261205T233000Z
-SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 6 - Nobody Knows
- I'm the Hero Until I Accidentally Steal a Spoon
-DESCRIPTION:We're back in Cyrodiil, where I'm apparently expected to save
- the world while observing every minor law about other people's cutlery. A
- hero can defeat monsters, but accidentally pick up a spoon and suddenly
- everybody has an opinion. Time for more Oblivion. Return to the province
- of Cyrodiil in a remastered version of the legendary open-world RPG. With
- the Emperor slain and mysterious Oblivion Gates opening across the land,
- we'll create our character, explore towns and ancient ruins, take on
- quests, join factions, delve into dangerous dungeons and battle the forces
- of Mehrunes Dagon. Whether we follow the main story or get completely
- distracted by side quests, there's a huge fantasy world waiting to be
- rediscovered.
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:The Elder Scrolls IV: Oblivion Remastered
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stream-25352211@dr-ravenholm
 DTSTAMP:20261115T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261206T213000Z
 DTEND:20261206T233000Z
 SUMMARY:Movie Night | Ep. 92 - Star Trek III: The Search for Spock (1984)
@@ -193,15 +92,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25362211@dr-ravenholm
 DTSTAMP:20261116T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261207T213000Z
 DTEND:20261207T233000Z
 SUMMARY:Construction Simulator | Ep. 52 - If That Concrete Pump Breaks
  Down Again, I'm Burying It in the Bypass.
-DESCRIPTION: Construction Simulator is back - bigger and better than ever!
- Take charge of over 70 machines, dozens of them brand new to the
- franchise, and build to your heart's content on two huge maps - on your
- own or with your friends!
+DESCRIPTION:We're back on the bypass project in Construction Simulator,
+ and my patience with the concrete pump is wearing dangerously thin. If it
+ decides to cause trouble again, we may have to consider whether burying
+ heavy machinery counts as an acceptable construction technique.
+ Construction Simulator is back - bigger and better than ever! Take charge
+ of over 70 machines, dozens of them brand new to the franchise, and build
+ to your heart's content on two huge maps - on your own or with your
+ friends!
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Construction Simulator
 STATUS:CONFIRMED
@@ -210,16 +113,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25372211@dr-ravenholm
 DTSTAMP:20261117T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261208T213000Z
 DTEND:20261208T233000Z
 SUMMARY:Dune: Awakening | Ep. 31 - Someone Put New Things in the Desert.
  Let's Go Poke Them
-DESCRIPTION: Rise from survival to greatness and challenge the power of an
- Imperium in Dune: Awakening, a brand-new open world survival and crafting
- game. Alone or together with others, you must survive the sandworm, build
- a home, craft your ornithopter, and unravel the story of the missing
- Fremen.
+DESCRIPTION:We're heading back to Arrakis in Dune: Awakening, where
+ something new is waiting out in the desert. Naturally, the sensible
+ response is to investigate it immediately. What could possibly go wrong
+ when curiosity meets one of the most dangerous environments imaginable?
+ Rise from survival to greatness and challenge the power of an Imperium in
+ Dune: Awakening, a brand-new open world survival and crafting game. Alone
+ or together with others, you must survive the sandworm, build a home,
+ craft your ornithopter, and unravel the story of the missing Fremen.
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Dune: Awakening
 STATUS:CONFIRMED
@@ -228,21 +134,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25382211@dr-ravenholm
 DTSTAMP:20261118T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261209T213000Z
 DTEND:20261209T233000Z
 SUMMARY:Hitman: Codename 47 | Ep. 2 - The Barcode's Not for Scanning, Mate
-DESCRIPTION: Step into the polished shoes of Agent 47 as we return to
- where the legendary Hitman franchise began! In this classic stealth-action
- game from 2000, we'll take on dangerous contracts across the globe, using
- disguises, careful planning and a variety of weapons to complete our
- assignments. From the bustling streets of Hong Kong to the jungles of
- Colombia, we'll navigate challenging environments while gradually
- uncovering the mysterious origins of Agent 47 himself. Expect plenty of
- sneaking around, questionable disguises, unexpected complications and
- carefully laid plans that will probably go spectacularly wrong. Can we
- become the ultimate professional assassin, or will our attempts at stealth
- descend into complete chaos?
+DESCRIPTION:Agent 47 returns for another evening of stealth, disguises,
+ and carefully planned assassinations. Unfortunately, that distinctive
+ barcode appears to be attracting the wrong sort of attention. I'm fairly
+ certain Diana's training never covered what to do when somebody mistakes
+ your head for supermarket stock. Step into the polished shoes of Agent 47
+ as we return to where the legendary Hitman franchise began! In this
+ classic stealth-action game from 2000, we'll take on dangerous contracts
+ across the globe, using disguises, careful planning and a variety of
+ weapons to complete our assignments. From the bustling streets of Hong
+ Kong to the jungles of Colombia, we'll navigate challenging environments
+ while gradually uncovering the mysterious origins of Agent 47 himself.
+ Expect plenty of sneaking around, questionable disguises, unexpected
+ complications and carefully laid plans that will probably go spectacularly
+ wrong. Can we become the ultimate professional assassin, or will our
+ attempts at stealth descend into complete chaos?
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Hitman: Codename 47
 STATUS:CONFIRMED
@@ -251,11 +161,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25392211@dr-ravenholm
 DTSTAMP:20261119T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261210T213000Z
 DTEND:20261210T233000Z
-SUMMARY:Bayonetta Origins: Cereza and the Lost Demon | Ep. 4
-DESCRIPTION: A magical storybook adventure following a young Cereza, long
+SUMMARY:Bayonetta Origins: Cereza and the Lost Demon | Ep. 3 - Tiny Witch,
+ Big Forest, Absolutely No Adult Supervision
+DESCRIPTION:Cereza and Cheshire continue their magical adventure through
+ the mysterious forest, encountering strange creatures and solving puzzles
+ along the way. There's still no responsible adult in sight, which probably
+ explains why we're allowed to wander into places that sensible people
+ would avoid. A magical storybook adventure following a young Cereza, long
  before she became the legendary Bayonetta. Alongside her demon companion
  Cheshire, she explores an enchanted forest filled with puzzles, secrets,
  and dangerous creatures in a beautifully illustrated fantasy world.
@@ -267,15 +182,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25402211@dr-ravenholm
 DTSTAMP:20261120T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261211T213000Z
 DTEND:20261211T233000Z
-SUMMARY:Red Dead Redemption II | Ep. 27 - I've Buried Better Men Than the
- Ones Still Walking
-DESCRIPTION: Arthur Morgan and the Van der Linde Gang are outlaws on the
- run. With federal agents and bounty hunters massing on their heels, the
- gang must rob, steal, and fight their way across the rugged heartland in
- order to survive.
+SUMMARY:Red Dead Redemption II | Ep. 26 - The Devil Don't Knock Before He
+ Comes Calling
+DESCRIPTION:Arthur Morgan's journey continues, and trouble rarely has the
+ courtesy to announce itself beforehand. Between the gang's problems and
+ the dangers of the frontier, I suspect another peaceful evening is
+ unlikely. Let's see what Episode 26 has waiting for us. Arthur Morgan and
+ the Van der Linde Gang are outlaws on the run. With federal agents and
+ bounty hunters massing on their heels, the gang must rob, steal, and fight
+ their way across the rugged heartland in order to survive.
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Red Dead Redemption II
 STATUS:CONFIRMED
@@ -284,18 +202,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25412211@dr-ravenholm
 DTSTAMP:20261121T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261212T213000Z
 DTEND:20261212T233000Z
-SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 7 - Cyrodiil:
- Where Stealing One Apple Summons the Entire City Watch
-DESCRIPTION: Return to the province of Cyrodiil in a remastered version of
- the legendary open-world RPG. With the Emperor slain and mysterious
- Oblivion Gates opening across the land, we'll create our character,
- explore towns and ancient ruins, take on quests, join factions, delve into
- dangerous dungeons and battle the forces of Mehrunes Dagon. Whether we
- follow the main story or get completely distracted by side quests, there's
- a huge fantasy world waiting to be rediscovered.
+SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 6 - Nobody Knows
+ I'm the Hero Until I Accidentally Steal a Spoon
+DESCRIPTION:We're back in Cyrodiil, where saving the world is apparently
+ less important than respecting somebody else's fruit bowl. Expect more
+ quests, exploration, and the possibility of attracting the entire city
+ watch over an apple that probably wasn't worth stealing anyway. Return to
+ the province of Cyrodiil in a remastered version of the legendary
+ open-world RPG. With the Emperor slain and mysterious Oblivion Gates
+ opening across the land, we'll create our character, explore towns and
+ ancient ruins, take on quests, join factions, delve into dangerous
+ dungeons and battle the forces of Mehrunes Dagon. Whether we follow the
+ main story or get completely distracted by side quests, there's a huge
+ fantasy world waiting to be rediscovered.
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:The Elder Scrolls IV: Oblivion Remastered
 STATUS:CONFIRMED
@@ -304,11 +226,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25422211@dr-ravenholm
 DTSTAMP:20261122T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:Movie Night | Ep. 93 - Star Trek IV: The Voyage Home (1986)
-DESCRIPTION: Meet you all on Discord for Movie Night.
+DESCRIPTION:Movie Night reaches Episode 93 as we continue our classic Star
+ Trek journey with The Voyage Home. Kirk and the crew have a rather unusual
+ mission involving Earth, time travel, and humpback whales. Grab your
+ snacks and join us for another relaxed evening with the community. Meet
+ you all on Discord for Movie Night.
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Movie Night
 STATUS:CONFIRMED
@@ -317,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25432211@dr-ravenholm
 DTSTAMP:20261123T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z
 SUMMARY:Motor Town: Behind The Wheel | Ep. 19
@@ -333,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25442211@dr-ravenholm
 DTSTAMP:20261124T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261215T213000Z
 DTEND:20261215T233000Z
 SUMMARY:Valheim | Ep. 2 - Viking by Profession, Berry Collector by
@@ -354,20 +280,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25452211@dr-ravenholm
 DTSTAMP:20261125T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261216T213000Z
 DTEND:20261216T233000Z
-SUMMARY:Left 4 Dead | Ep. 1
+SUMMARY:How They Built the Pyramids | Ep. 1
 DESCRIPTION:
 URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Left 4 Dead
+CATEGORIES:How They Built the Pyramids
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stream-25462211@dr-ravenholm
 DTSTAMP:20261126T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261217T213000Z
 DTEND:20261217T233000Z
 SUMMARY:Crime Scene Cleaner | Ep. 17 - I Cleaned One Spot and Uncovered
@@ -385,10 +311,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25472211@dr-ravenholm
 DTSTAMP:20261127T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261218T213000Z
 DTEND:20261218T233000Z
-SUMMARY:Red Dead Redemption II | Ep. 28
+SUMMARY:Red Dead Redemption II | Ep. 27 - I've Buried Better Men Than the
+ Ones Still Walking
 DESCRIPTION: Arthur Morgan and the Van der Linde Gang are outlaws on the
  run. With federal agents and bounty hunters massing on their heels, the
  gang must rob, steal, and fight their way across the rugged heartland in
@@ -401,10 +328,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25482211@dr-ravenholm
 DTSTAMP:20261128T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261219T213000Z
 DTEND:20261219T233000Z
-SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 8
+SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 7 - Cyrodiil:
+ Where Stealing One Apple Summons the Entire City Watch
 DESCRIPTION: Return to the province of Cyrodiil in a remastered version of
  the legendary open-world RPG. With the Emperor slain and mysterious
  Oblivion Gates opening across the land, we'll create our character,
@@ -420,7 +348,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25492211@dr-ravenholm
 DTSTAMP:20261129T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261220T213000Z
 DTEND:20261220T233000Z
 SUMMARY:Movie Night | Ep. 94
@@ -431,9 +359,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:stream-25502211@dr-ravenholm
+DTSTAMP:20261130T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261221T213000Z
+DTEND:20261221T233000Z
+SUMMARY:Motor Town: Behind The Wheel | Ep. 20
+DESCRIPTION: Enjoy realistic driving in the open world. Relaxing cargo
+ deliveries or driving buses and taxis will give you enough money to buy
+ new cars and parts. You can test your driving skills at the race track.
+ It's all about pure driving pleasure!
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Motor Town: Behind The Wheel
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:stream-25512211@dr-ravenholm
 DTSTAMP:20261201T010000Z
-LAST-MODIFIED:20261202T231700Z
+LAST-MODIFIED:20261206T160700Z
 DTSTART:20261222T213000Z
 DTEND:20261222T233000Z
 SUMMARY:Valheim | Ep. 3 - Dear Odin, Please Stop Sending Things to My House
@@ -447,6 +391,130 @@ DESCRIPTION: Welcome to Ravenheim, my private Valheim server where I'll be
  who knows what stories we'll create along the way!
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Valheim
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25522211@dr-ravenholm
+DTSTAMP:20261202T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261223T213000Z
+DTEND:20261223T233000Z
+SUMMARY:Pixel Chaos: Tidy Up the Museum | Ep. 1
+DESCRIPTION: It's time to bring a little order to the chaos as we step
+ inside a grand Victorian museum buried beneath thousands of colourful
+ cubes! In this wonderfully cosy first-person organising game, we'll
+ explore elegant galleries, clear enormous piles of scattered cubes and
+ return them to their correct places, gradually revealing beautiful pixel
+ artwork and rebuilding charming 3D voxel sculptures. Along the way, we'll
+ restore portraits, animals and special exhibits while unlocking magical
+ tools and spells to make our tidying adventures a little easier. With no
+ pressure or rush, we can enjoy watching the museum transform from a
+ chaotic mess into a beautifully organised exhibition space. Expect plenty
+ of satisfying moments, colourful discoveries, questionable organisational
+ skills and the inevitable temptation to complete just one more exhibit
+ before finishing the stream!
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Pixel Chaos: Tidy Up the Museum
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25532211@dr-ravenholm
+DTSTAMP:20261203T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261224T213000Z
+DTEND:20261224T233000Z
+SUMMARY:DinoBones: Tidy Up the Museum | Ep. 1
+DESCRIPTION: It's time to unleash our inner palaeontologist and tackle
+ another wonderfully chaotic museum! In this cosy first-person restoration
+ simulator, we'll collect, identify and carefully assemble around 2,000
+ scattered dinosaur bones to reconstruct nine magnificent prehistoric
+ skeletons. We'll rummage through overturned crates, search the museum's
+ halls and learn to recognise different bones by their colour, texture and
+ appearance. As we gradually restore the exhibits, we'll uncover hidden
+ surprises, trigger special events and earn little rewards that bring the
+ museum back to life. There's no rush, no complicated upgrade systems and,
+ most importantly, we have an adorable cat to keep us company! Expect
+ plenty of satisfying discoveries, questionable knowledge of dinosaur
+ anatomy and the inevitable temptation to finish just one more skeleton
+ before calling it a night.
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:DinoBones: Tidy Up the Museum
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25542211@dr-ravenholm
+DTSTAMP:20261204T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261225T213000Z
+DTEND:20261225T233000Z
+SUMMARY:Stained Glass Lighthouse 300 Piece Jigsaw Puzzles - Part 1
+DESCRIPTION: Grab a cuppa and settle in for another cosy and relaxing
+ puzzle-building stream as we tackle a beautiful stained glass-style
+ lighthouse jigsaw puzzle together on camera! This time, we'll be piecing
+ together a stunning coastal scene featuring a lighthouse standing proudly
+ above a rocky shoreline, a glowing golden sunset and colourful reflections
+ dancing across the ocean. With its vibrant shades of blue, orange and
+ yellow, intricate patterns and stained glass-inspired artwork, this puzzle
+ should provide a lovely mix of relaxation and challenge. We'll sort
+ through the pieces, hunt for those elusive matches and enjoy some friendly
+ conversation as the picture gradually comes together. No rush, no pressure
+ - just a cosy evening of puzzling, good company and hopefully the
+ satisfaction of placing that final piece!
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Jigsaw Puzzle
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25552211@dr-ravenholm
+DTSTAMP:20261205T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261226T213000Z
+DTEND:20261226T233000Z
+SUMMARY:Stained Glass Lighthouse 300 Piece Jigsaw Puzzles - Part 2
+DESCRIPTION: Grab a cuppa and settle in for another cosy and relaxing
+ puzzle-building stream as we tackle a beautiful stained glass-style
+ lighthouse jigsaw puzzle together on camera! This time, we'll be piecing
+ together a stunning coastal scene featuring a lighthouse standing proudly
+ above a rocky shoreline, a glowing golden sunset and colourful reflections
+ dancing across the ocean. With its vibrant shades of blue, orange and
+ yellow, intricate patterns and stained glass-inspired artwork, this puzzle
+ should provide a lovely mix of relaxation and challenge. We'll sort
+ through the pieces, hunt for those elusive matches and enjoy some friendly
+ conversation as the picture gradually comes together. No rush, no pressure
+ - just a cosy evening of puzzling, good company and hopefully the
+ satisfaction of placing that final piece!
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Jigsaw Puzzle
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25562211@dr-ravenholm
+DTSTAMP:20261206T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261227T213000Z
+DTEND:20261227T233000Z
+SUMMARY:Movie Night | Ep. 95
+DESCRIPTION: Meet you all on Discord for Movie Night.
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Movie Night
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25572211@dr-ravenholm
+DTSTAMP:20261207T010000Z
+LAST-MODIFIED:20261206T160700Z
+DTSTART:20261228T213000Z
+DTEND:20261228T233000Z
+SUMMARY:Tidy Wizard: A Place For Every Plate | Ep. 1
+DESCRIPTION:
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Tidy Wizard: A Place For Every Plate
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
