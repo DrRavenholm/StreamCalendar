@@ -4,36 +4,9 @@ PRODID:-////Stream Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:stream-25312211@dr-ravenholm
-DTSTAMP:20261111T010000Z
-LAST-MODIFIED:20261209T210300Z
-DTSTART:20261202T213000Z
-DTEND:20261202T233000Z
-SUMMARY:Hitman: Codename 47 | Ep. 1 - Diana, You Never Mentioned There'd
- Be This Many Witnesses
-DESCRIPTION:A brand-new series begins with Hitman: Codename 47, where
- discretion is supposed to be part of the job. Diana's briefing appears to
- have overlooked one small problem: all these witnesses. Let's find out
- whether I can stay unnoticed long enough to get anything done. Step into
- the polished shoes of Agent 47 as we return to where the legendary Hitman
- franchise began! In this classic stealth-action game from 2000, we'll take
- on dangerous contracts across the globe, using disguises, careful planning
- and a variety of weapons to complete our assignments. From the bustling
- streets of Hong Kong to the jungles of Colombia, we'll navigate
- challenging environments while gradually uncovering the mysterious origins
- of Agent 47 himself. Expect plenty of sneaking around, questionable
- disguises, unexpected complications and carefully laid plans that will
- probably go spectacularly wrong. Can we become the ultimate professional
- assassin, or will our attempts at stealth descend into complete chaos?
-URL:https://www.youtube.com/watch?v=3YJZ0HRFaMc
-CATEGORIES:Hitman: Codename 47
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:stream-25352211@dr-ravenholm
 DTSTAMP:20261115T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261206T213000Z
 DTEND:20261206T233000Z
 SUMMARY:Movie Night | Ep. 92 - Star Trek III: The Search for Spock (1984)
@@ -50,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25362211@dr-ravenholm
 DTSTAMP:20261116T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261207T213000Z
 DTEND:20261207T233000Z
 SUMMARY:Construction Simulator | Ep. 52 - If That Concrete Pump Breaks
@@ -71,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25382211@dr-ravenholm
 DTSTAMP:20261118T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261209T213000Z
 DTEND:20261209T233000Z
 SUMMARY:Hitman: Codename 47 | Ep. 2 - The Barcode's Not for Scanning, Mate
@@ -90,36 +63,15 @@ DESCRIPTION:Agent 47 returns for another evening of stealth, disguises,
  complications and carefully laid plans that will probably go spectacularly
  wrong. Can we become the ultimate professional assassin, or will our
  attempts at stealth descend into complete chaos?
-URL:https://www.twitch.tv/dr_ravenholm
+URL:https://www.youtube.com/watch?v=dIYyEjKmzxQ
 CATEGORIES:Hitman: Codename 47
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25392211@dr-ravenholm
-DTSTAMP:20261119T010000Z
-LAST-MODIFIED:20261209T210300Z
-DTSTART:20261210T213000Z
-DTEND:20261210T233000Z
-SUMMARY:Bayonetta Origins: Cereza and the Lost Demon | Ep. 3 - Tiny Witch,
- Big Forest, Absolutely No Adult Supervision
-DESCRIPTION:Cereza and Cheshire continue their magical adventure through
- the mysterious forest, encountering strange creatures and solving puzzles
- along the way. There's still no responsible adult in sight, which probably
- explains why we're allowed to wander into places that sensible people
- would avoid. A magical storybook adventure following a young Cereza, long
- before she became the legendary Bayonetta. Alongside her demon companion
- Cheshire, she explores an enchanted forest filled with puzzles, secrets,
- and dangerous creatures in a beautifully illustrated fantasy world.
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Bayonetta Origins: Cereza and the Lost Demon
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stream-25402211@dr-ravenholm
 DTSTAMP:20261120T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261211T213000Z
 DTEND:20261211T233000Z
 SUMMARY:Red Dead Redemption II | Ep. 26 - The Devil Don't Knock Before He
@@ -139,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25412211@dr-ravenholm
 DTSTAMP:20261121T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261212T213000Z
 DTEND:20261212T233000Z
 SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 6 - Nobody Knows
@@ -163,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25422211@dr-ravenholm
 DTSTAMP:20261122T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:Movie Night | Ep. 93 - Star Trek IV: The Voyage Home (1986)
@@ -180,23 +132,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25432211@dr-ravenholm
 DTSTAMP:20261123T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z
-SUMMARY:Motor Town: Behind The Wheel | Ep. 19
-DESCRIPTION: Enjoy realistic driving in the open world. Relaxing cargo
- deliveries or driving buses and taxis will give you enough money to buy
- new cars and parts. You can test your driving skills at the race track.
- It's all about pure driving pleasure!
+SUMMARY:Construction Simulator | Ep. 53
+DESCRIPTION: Construction Simulator is back - bigger and better than ever!
+ Take charge of over 70 machines, dozens of them brand new to the
+ franchise, and build to your heart's content on two huge maps - on your
+ own or with your friends!
 URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Motor Town: Behind The Wheel
+CATEGORIES:Construction Simulator
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stream-25442211@dr-ravenholm
 DTSTAMP:20261124T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261215T213000Z
 DTEND:20261215T233000Z
 SUMMARY:Dune: Awakening | Ep. 31 - Someone Put New Things in the Desert.
@@ -214,22 +166,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25452211@dr-ravenholm
 DTSTAMP:20261125T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261216T213000Z
 DTEND:20261216T233000Z
-SUMMARY:How They Built the Pyramids | Ep. 1
-DESCRIPTION:
-URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:How They Built the Pyramids
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:stream-25462211@dr-ravenholm
-DTSTAMP:20261126T010000Z
-LAST-MODIFIED:20261209T210300Z
-DTSTART:20261217T213000Z
-DTEND:20261217T233000Z
 SUMMARY:Crime Scene Cleaner | Ep. 17 - I Cleaned One Spot and Uncovered
  Three More
 DESCRIPTION: Once you get tangled with the mob, you will forever be a part
@@ -243,9 +182,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:stream-25462211@dr-ravenholm
+DTSTAMP:20261126T010000Z
+LAST-MODIFIED:20261211T212000Z
+DTSTART:20261217T213000Z
+DTEND:20261217T233000Z
+SUMMARY:Bayonetta Origins: Cereza and the Lost Demon | Ep. 3 - Tiny Witch,
+ Big Forest, Absolutely No Adult Supervision
+DESCRIPTION: A magical storybook adventure following a young Cereza, long
+ before she became the legendary Bayonetta. Alongside her demon companion
+ Cheshire, she explores an enchanted forest filled with puzzles, secrets,
+ and dangerous creatures in a beautifully illustrated fantasy world.
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Bayonetta Origins: Cereza and the Lost Demon
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:stream-25472211@dr-ravenholm
 DTSTAMP:20261127T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261218T213000Z
 DTEND:20261218T233000Z
 SUMMARY:Red Dead Redemption II | Ep. 27 - I've Buried Better Men Than the
@@ -262,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25482211@dr-ravenholm
 DTSTAMP:20261128T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261219T213000Z
 DTEND:20261219T233000Z
 SUMMARY:The Elder Scrolls IV: Oblivion Remastered | Ep. 7 - Cyrodiil:
@@ -282,7 +238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25492211@dr-ravenholm
 DTSTAMP:20261129T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261220T213000Z
 DTEND:20261220T233000Z
 SUMMARY:Movie Night | Ep. 94
@@ -295,23 +251,60 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25502211@dr-ravenholm
 DTSTAMP:20261130T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z
-SUMMARY:Motor Town: Behind The Wheel | Ep. 20
-DESCRIPTION: Enjoy realistic driving in the open world. Relaxing cargo
- deliveries or driving buses and taxis will give you enough money to buy
- new cars and parts. You can test your driving skills at the race track.
- It's all about pure driving pleasure!
+SUMMARY:Lost Bitcoin | Ep. 1
+DESCRIPTION: It's time to grab our digging equipment and embark on a
+ rather unusual treasure hunt through an enormous junkyard in search of a
+ missing Bitcoin wallet! In this addictive digging and automation
+ simulator, we'll sift through mountains of rubbish, turn unwanted scrap
+ into cash and unlock over 120 upgrades to make our search more efficient.
+ As we dig deeper, we'll establish our own automated factory using cranes,
+ conveyor belts and machinery to generate income while we continue hunting
+ for buried treasures. Along the way, we'll crack open safes, investigate
+ mysterious discoveries and check countless USB sticks in the hope of
+ finding our missing fortune. Whether we're digging alone or teaming up
+ with friends, expect plenty of satisfying progress, questionable financial
+ decisions and the inevitable temptation to dig just a little deeper. Will
+ we finally uncover our lost Bitcoin, or simply become very successful
+ rubbish collectors?
 URL:https://www.twitch.tv/dr_ravenholm
-CATEGORIES:Motor Town: Behind The Wheel
+CATEGORIES:Lost Bitcoin
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25512211@dr-ravenholm
+DTSTAMP:20261201T010000Z
+LAST-MODIFIED:20261211T212000Z
+DTSTART:20261222T213000Z
+DTEND:20261222T233000Z
+SUMMARY:How They Built the Pyramids | Ep. 1
+DESCRIPTION: It's time to head to ancient Egypt and take on the rather
+ ambitious challenge of building our very own pyramid! In this humorous
+ construction and automation simulator, we'll turn clay from the Nile into
+ bricks, gradually constructing a towering 65-metre pyramid made up of a
+ whopping 23,426 blocks across 26 layers. Starting with a small
+ brick-making operation, we'll recruit Shabti workers, upgrade our
+ abilities and develop automated production lines to make construction a
+ little easier. With support for up to eight players, we can work together,
+ divide responsibilities or experiment with some hilariously unconventional
+ methods of transporting bricks. Once our pyramid is complete, we can
+ continue expanding our operation, constructing monuments and earning
+ blessings. Expect plenty of satisfying construction, questionable
+ engineering decisions and the occasional flying brick. Who needs ancient
+ Egyptian engineering expertise when we've got enthusiasm and absolutely no
+ idea what we're doing?
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:How They Built the Pyramids
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stream-25522211@dr-ravenholm
 DTSTAMP:20261202T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261223T213000Z
 DTEND:20261223T233000Z
 SUMMARY:Pixel Chaos: Tidy Up the Museum | Ep. 1
@@ -336,7 +329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25532211@dr-ravenholm
 DTSTAMP:20261203T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261224T213000Z
 DTEND:20261224T233000Z
 SUMMARY:DinoBones: Tidy Up the Museum | Ep. 1
@@ -361,7 +354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25542211@dr-ravenholm
 DTSTAMP:20261204T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261225T213000Z
 DTEND:20261225T233000Z
 SUMMARY:Stained Glass Lighthouse 300 Piece Jigsaw Puzzles - Part 1
@@ -385,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25552211@dr-ravenholm
 DTSTAMP:20261205T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261226T213000Z
 DTEND:20261226T233000Z
 SUMMARY:Stained Glass Lighthouse 300 Piece Jigsaw Puzzles - Part 2
@@ -409,7 +402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25562211@dr-ravenholm
 DTSTAMP:20261206T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261227T213000Z
 DTEND:20261227T233000Z
 SUMMARY:Movie Night | Ep. 95
@@ -422,11 +415,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25572211@dr-ravenholm
 DTSTAMP:20261207T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261228T213000Z
 DTEND:20261228T233000Z
 SUMMARY:Tidy Wizard: A Place For Every Plate | Ep. 1
-DESCRIPTION:
+DESCRIPTION: It's time to grab our wizarding robes and bring a little
+ magical order to the chaos! In this wonderfully cosy first-person
+ organising simulator, we'll take on the role of an apprentice wizard
+ tasked with cleaning up a grand castle dining hall after a spell has gone
+ spectacularly wrong. With over 2,500 plates scattered across the hall and
+ covered in magical goo, we'll use our powers to collect them, wash them in
+ an enchanted floating sphere of water and carefully organise them by
+ material and family crest. As we complete shelves, we'll unlock new spells
+ that allow us to carry more plates, attract matching sets and magically
+ sort and shelve our growing collection. There's no rush or pressure, just
+ a relaxing magical adventure filled with satisfying moments, questionable
+ wizarding skills and the inevitable temptation to finish just one more
+ shelf before calling it a night! Who knew washing the dishes could be this
+ much fun?
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Tidy Wizard: A Place For Every Plate
 STATUS:CONFIRMED
@@ -435,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25582211@dr-ravenholm
 DTSTAMP:20261208T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261229T213000Z
 DTEND:20261229T233000Z
 SUMMARY:Brick by Brick: Tidy Up the Small Town! | Ep. 1
@@ -459,7 +465,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stream-25592211@dr-ravenholm
 DTSTAMP:20261209T010000Z
-LAST-MODIFIED:20261209T210300Z
+LAST-MODIFIED:20261211T212000Z
 DTSTART:20261230T213000Z
 DTEND:20261230T233000Z
 SUMMARY:Dressmaker | Ep. 1
@@ -477,6 +483,41 @@ DESCRIPTION: It's time to swap our usual adventures for something a little
  some truly questionable fashion disasters?
 URL:https://www.twitch.tv/dr_ravenholm
 CATEGORIES:Dressmaker
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25602211@dr-ravenholm
+DTSTAMP:20261210T010000Z
+LAST-MODIFIED:20261211T212000Z
+DTSTART:20261231T213000Z
+DTEND:20261231T233000Z
+SUMMARY:Alien: Fate of the Nostromo | Ep. 3 - Right, Who's Left the Acid
+ Blood All Over the Floor?
+DESCRIPTION: Based on the 1979 film, in ALIEN: Fate of the Nostromo,
+ players take the role of Nostromo crew members Ripley, Lambert, Parker,
+ Brett, or Dallas. Over the course of the game, they collect scrap, craft
+ items, and fulfil different objectives. The crew will lose and gain morale
+ as they encounter the Alien and other situations. If crew morale reaches
+ zero, players lose the game.
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Alien: Fate of the Nostromo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stream-25612211@dr-ravenholm
+DTSTAMP:20261211T010000Z
+LAST-MODIFIED:20261211T212000Z
+DTSTART:20270101T213000Z
+DTEND:20270101T233000Z
+SUMMARY:Red Dead Redemption II | Ep. 28
+DESCRIPTION: Arthur Morgan and the Van der Linde Gang are outlaws on the
+ run. With federal agents and bounty hunters massing on their heels, the
+ gang must rob, steal, and fight their way across the rugged heartland in
+ order to survive.
+URL:https://www.twitch.tv/dr_ravenholm
+CATEGORIES:Red Dead Redemption II
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
